@@ -1,0 +1,35 @@
+trackly/
+│
+├── public/
+│   ├── logo.svg
+│   └── images/
+│
+├── prisma/
+│   └── schema.prisma
+│
+├── src/
+│   ├── app/
+│   │   ├── dashboard/
+│   │   ├── transactions/
+│   │   ├── budgets/
+│   │   ├── analytics/
+│   │   ├── settings/
+│   │   └── api/
+│   │
+│   ├── components/
+│   │   ├── dashboard/
+│   │   ├── transactions/
+│   │   ├── charts/
+│   │   └── ui/
+│   │
+│   ├── lib/
+│   ├── hooks/
+│   ├── types/
+│   └── utils/
+│
+├── tests/
+├── .env.example
+├── .gitignore
+├── LICENSE
+├── README.md
+└── package.json
